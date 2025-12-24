@@ -1,0 +1,41 @@
+import {
+  Menu,
+  Search,
+  Mic,
+  Video,
+  Bell,
+  User,
+  Home,
+  Compass,
+  PlaySquare,
+  Clock,
+  ThumbsUp,
+  MoreVertical,
+  Share2,
+  ListPlus,
+  Settings,
+  X,
+  ChevronDown,
+  Filter
+} from 'lucide-react';
+
+export const Icons = {
+  Menu,
+  Search,
+  Mic,
+  Video,
+  Bell,
+  User,
+  Home,
+  Compass,
+  PlaySquare,
+  Clock,
+  ThumbsUp,
+  MoreVertical,
+  Share2,
+  ListPlus,
+  Settings,
+  X,
+  ChevronDown,
+  Filter
+};

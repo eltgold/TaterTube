@@ -1,0 +1,5 @@
+{
+  "name": "TaterTube",
+  "description": "A YouTube-inspired video streaming application featuring a modern dark UI, trending feeds, AI-powered SafeSearch, and a distraction-free watch experience.",
+  "requestFramePermissions": []
+}
